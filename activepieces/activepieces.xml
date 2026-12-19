@@ -13,7 +13,7 @@
   <Category>Productivity: Tools: Other:</Category>
   <WebUI>http://[IP]:[PORT:80]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/Uzf57nx.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/activepieces-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

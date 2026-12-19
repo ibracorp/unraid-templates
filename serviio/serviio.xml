@@ -12,7 +12,7 @@
 Make sure to give it some time then restart the container at least once. If you want to use a custom config you need to map the path: /opt/serviio/config to your AppData install directory.</Overview>
   <Category>MediaServer:Video MediaServer:Music MediaServer:Books MediaServer:Photos MediaServer:Other</Category>
   <WebUI>http://[IP]:[PORT:23423]/console</WebUI>
-  <Icon>https://i.imgur.com/Pcals31.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/serviio-icon.png</Icon>
   <DonateText>Help support our work by buying us a beer</DonateText>
   <DonateLink>https://paypal.me/ibracorp</DonateLink>
   <Networking>

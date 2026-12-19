@@ -17,7 +17,7 @@ You will need the quant-ux-backend for this to work.</Overview>
   <Category>Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:8082]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/jjSgyHO.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/quant-ux-frontend-icon.png</Icon>
   <ExtraParams>--restart unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>

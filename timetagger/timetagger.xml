@@ -15,7 +15,7 @@ Use https://timetagger.app/cred to generate your credentials you will use to log
   <Category>Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:80]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/kQTshW1.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/timetagger-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

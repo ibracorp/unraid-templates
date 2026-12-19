@@ -15,7 +15,7 @@ You will need the quant-ux-frontend for this to work.</Overview>
   <Category>Productivity: Tools:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/R83G3Tg.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/quant-ux-backend-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
