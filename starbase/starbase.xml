@@ -17,7 +17,7 @@ Modify per your requirements</Overview>
   <Category>Productivity: Tools: Other:</Category>
   <WebUI>http://[IP]:[PORT:4173]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/dMTz5iU.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/starbase-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

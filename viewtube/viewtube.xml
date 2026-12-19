@@ -16,7 +16,7 @@ https://hub.docker.com/r/mauriceo/viewtube/</Overview>
   <Category>Tools: MediaApp:Video</Category>
   <WebUI>http://[IP]:[PORT:8066]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/lvFTgAe.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/viewtube-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

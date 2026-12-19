@@ -14,7 +14,7 @@
   <Category>Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:3000]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/mwmNzNQ.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/cal.com-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

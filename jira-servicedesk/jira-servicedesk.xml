@@ -46,7 +46,7 @@
     </Volume>
   </Data>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
-  <Icon>https://i.imgur.com/rNMse7m.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ibracorp/unraid-templates/master/images/jira-servicedesk-icon.png</Icon>
   <DonateText>Help support my work by buying me a beer</DonateText>
   <DonateLink>https://bit.ly/3r3Ntg2</DonateLink>
   <DonateImg>https://i.imgur.com/VHSkew7.png</DonateImg>
